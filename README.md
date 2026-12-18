@@ -81,6 +81,4 @@ Jie Fan and Hairong Qi proposed [Challenge 1.25](study/CHALLENGE.md) for [Micros
 
 William Suan led planning and developed the theory starting Tuesday, December 15. Claude Opus 5.5 and Fable 5.2 wrote nearly all project code, assisted with calculations, and ran experiments. Claude also contributed substantially to video production, repository preparation, and writing.
 
-*A separate acknowledgment of Codex contributions and project history is pending.*
-
 [Contributions](CONTRIBUTIONS.md) · [Sources, transformations and licenses](study/ATTRIBUTION.md) · [Prior work](study/PRIOR-WORK.md) · [Paper source](paper/README.md)

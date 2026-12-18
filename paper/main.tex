@@ -46,8 +46,7 @@
 \vspace{3.5pt}
 {\color{violet}\hrule height .85pt}
 \vspace{8pt}
-\noindent\textbf{Abstract.}
-At 20\% sampling, direct detection took 26.8\% less processing time per field than detection after local filling (52.34 vs.\ 71.48\,ms). In this archived comparison on 21 previously studied simulated \wse{} fields, pooled F1 scores were similar (0.8666 vs.\ 0.8631). The direct detector reached our targets of at least 90\% precision and 75\% recall at 20\%, the first tested fraction to pass when pooling both views. No tested fraction met both targets under added noise alone. Fourier filling gave smaller position errors among matched sites.
+\noindent\textbf{Abstract.} Our convolutional neural network (CNN) ranks defects directly from sparse measurements and a sampling mask. At 20\% sampling it used \textbf{26.8\% less CPU time} than filling gaps locally before detection (52.34 vs.\ 71.48\,ms per field), with comparable pooled F1 (0.8666 vs.\ 0.8631). On 21 previously studied simulated \wse{} fields, 20\% was the first tested fraction to reach 90\% precision and 75\% recall across both views. Under added noise alone, no fraction met both targets. Fourier filling gave smaller position errors among matched sites.
 \section{Introduction}
 In scanning transmission electron microscopy (STEM), a weak signal can suggest a missing atom. A skipped pixel carries no measurement. For an analyst ranking possible defects, is estimating the missing intensities worth the processing time? We tested three routes from the same measured pixels to a shortlist. One detector reads the samples directly. Two others first fill gaps using neighboring pixels or the repeating lattice~[1]. Each uses the original mask and a separately trained convolutional neural network (CNN).
 \section{Methods}

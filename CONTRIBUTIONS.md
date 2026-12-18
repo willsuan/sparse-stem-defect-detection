@@ -1,6 +1,6 @@
 # Author’s acknowledgment
 
-William Suan led planning and developed the theory starting Tuesday, December 15. Claude Opus 5.5 and Fable 5.2 wrote nearly all project code, performed calculations, and ran experiments. Claude also contributed substantially to video production, repository preparation, and writing.
+William Suan led planning and developed the theory starting Tuesday, December 15. Claude Opus 5.5 and Fable 5.2 wrote all project code, performed calculations and ran experiments as directed. Claude also contributed substantially to video production, repository preparation, and writing.
 
 [Data sources, software and licenses](study/ATTRIBUTION.md)
 
